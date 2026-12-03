@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balochistan Institute for Future Development (BIFD)</title>
+<meta name="description" content="BIFD works with young people, communities and partners to build a resilient future for Balochistan.">
+<style>
+:root{--bg:#ffffff;--surface:#f3f6fc;--text:#0e1a38;--muted:#4a5878;--brand:#0f2a66;--accent:#d11a32;--line:#dbe2f0;--hero:#0a1f52;--herotext:#ffffff;--btntext:#ffffff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081230;--surface:#101c44;--text:#f2f5fc;--muted:#a9b6d3;--brand:#8aaeff;--accent:#f0475b;--line:#22305f;--hero:#061029;--herotext:#ffffff;--btntext:#081230}}
+:root[data-theme="dark"]{--bg:#081230;--surface:#101c44;--text:#f2f5fc;--muted:#a9b6d3;--brand:#8aaeff;--accent:#f0475b;--line:#22305f;--hero:#061029;--herotext:#ffffff;--btntext:#081230}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--brand)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+.bar{max-width:1080px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.5px;font-size:1.25rem;color:var(--brand);text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+nav a{color:var(--text);text-decoration:none}
+nav a:hover{color:var(--brand)}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.hero{background:var(--hero);color:var(--herotext);padding:84px 0 76px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-110px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,var(--accent) 0,transparent 70%);opacity:.3}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.15;margin:12px 0 18px;max-width:760px}
+.hero p{max-width:620px;font-size:1.1rem;opacity:.92}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--accent);color:#ffffff}
+.btn.o{background:transparent;color:var(--herotext);border:2px solid var(--herotext)}
+section{padding:68px 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 10px}
+.lead{color:var(--muted);max-width:660px;margin:0 0 32px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .ic{font-size:1.8rem}
+.card h3{margin:10px 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.two{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:1.7rem;color:var(--brand)}
+.stat small{color:var(--muted)}
+ol.steps{padding-left:20px;margin:0}
+ol.steps li{margin-bottom:12px}
+.cta{background:var(--brand);color:var(--btntext);border-radius:20px;padding:40px 28px;text-align:center}
+.cta h2{margin-bottom:8px}
+.cta .btn{background:var(--btntext);color:var(--brand);margin-top:18px}
+.contact p{margin:6px 0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.88rem;text-align:center}
+.tbtn{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home">BIF<span>D</span></a>
+<nav><a href="#about">About</a><a href="#focus">Focus areas</a><a href="#approach">Approach</a><a href="#involved">Get involved</a><a href="#contact">Contact</a></nav>
+<button class="tbtn" id="tg" type="button" aria-label="Toggle theme">◐ Theme</button>
+</div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Balochistan Institute for Future Development</div>
+<h1>Building a resilient future for Balochistan, with its young people at the centre.</h1>
+<p>BIFD is a local, youth-focused institute that brings together communities, researchers and partners to turn ideas into practical action on food, climate, livelihoods and skills.</p>
+<div class="btns"><a class="btn" href="#involved">Get involved</a><a class="btn o" href="#focus">Our focus areas</a></div>
+</div></div>
+
+<section id="about"><div class="wrap two">
+<div>
+<h2>About BIFD</h2>
+<p class="lead">We believe lasting development in Balochistan starts with local knowledge and local voices, especially those of young people who are too often left out of decisions.</p>
+<p><b>Vision:</b> A prosperous, climate-resilient and inclusive Balochistan shaped by its youth.</p>
+<p><b>Mission:</b> To research, convene and support practical solutions that create skills, livelihoods and opportunity across all districts.</p>
+</div>
+<div class="stats">
+<div class="stat"><b>34</b><small>districts we aim to reach</small></div>
+<div class="stat"><b>Youth-led</b><small>ideas shape our work</small></div>
+<div class="stat"><b>3</b><small>languages: Balochi, Pashto, Urdu</small></div>
+<div class="stat"><b>Open</b><small>to partners and volunteers</small></div>
+</div>
+</div></section>
+
+<section id="focus" class="alt"><div class="wrap">
+<h2>Our focus areas</h2>
+<p class="lead">Agrifood is more than farming. It covers everything that gets food from land and sea to people’s plates, and the livelihoods around it.</p>
+<div class="grid">
+<div class="card"><div class="ic">🌾</div><h3>Agrifood systems</h3><p>Farming, livestock, fisheries, processing, markets and nutrition.</p></div>
+<div class="card"><div class="ic">💧</div><h3>Water and climate</h3><p>Drought, groundwater and flood resilience for communities.</p></div>
+<div class="card"><div class="ic">🎓</div><h3>Youth skills</h3><p>Training, mentoring and pathways into work and enterprise.</p></div>
+<div class="card"><div class="ic">💼</div><h3>Livelihoods</h3><p>Small business support, value addition and market links.</p></div>
+<div class="card"><div class="ic">📊</div><h3>Research and policy</h3><p>Evidence from the ground to inform better decisions.</p></div>
+<div class="card"><div class="ic">🤝</div><h3>Community dialogue</h3><p>Forums that bring different groups to the same table.</p></div>
+</div>
+</div></section>
+
+<section id="approach"><div class="wrap two">
+<div>
+<h2>How we work</h2>
+<p class="lead">We go to people instead of waiting for them to come to us.</p>
+<ol class="steps">
+<li><b>Listen.</b> Community meetings, surveys and voice notes in local languages.</li>
+<li><b>Bring together.</b> Youth, women, farmers, fishers, herders, experts and officials.</li>
+<li><b>Build.</b> Turn ideas into recommendations, programs and events.</li>
+<li><b>Report back.</b> Share what we heard and how it was used.</li>
+</ol>
+</div>
+<div class="card">
+<h3>Reaching beyond the usual voices</h3>
+<p>We meet young people where they already are, in universities, markets, sports clubs and online, and we make a special effort to include young women, coastal and nomadic youth, and those who are out of school.</p>
+</div>
+</div></section>
+
+<section id="involved"><div class="wrap">
+<div class="cta">
+<h2>Be part of the future of Balochistan</h2>
+<p>Volunteer, partner with us, or share your ideas. Every voice counts.</p>
+<a class="btn" href="mailto:info@bifd.org?subject=Getting%20involved%20with%20BIFD">Email us</a>
+</div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap two contact">
+<div>
+<h2>Contact</h2>
+<p class="lead">We would love to hear from you.</p>
+<p>📍 Quetta, Balochistan, Pakistan</p>
+<p>✉️ <a href="mailto:info@bifd.org">info@bifd.org</a></p>
+<p>📞 +92 XXX XXXXXXX</p>
+<p>💬 Facebook · Instagram · LinkedIn · WhatsApp</p>
+</div>
+<div class="card"><h3>Replace the placeholders</h3><p>Update the email, phone number, address and social links above with BIFD’s real details before sharing the site.</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Balochistan Institute for Future Development (BIFD). All rights reserved.</div></footer>
+
+<script>
+(function(){
+var r=document.documentElement,b=document.getElementById('tg');
+b.addEventListener('click',function(){
+var dark=r.getAttribute('data-theme')==='dark'||(r.getAttribute('data-theme')!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+r.setAttribute('data-theme',dark?'light':'dark');
+});
+})();
+</script>
+</body>
+</html>
